@@ -1,0 +1,14 @@
+/Users/holdenanderson/allmydifferentsharpProjects/Survey-Response-Checker/bin/Debug/net10.0/Survey-Response-Checker
+/Users/holdenanderson/allmydifferentsharpProjects/Survey-Response-Checker/bin/Debug/net10.0/Survey-Response-Checker.deps.json
+/Users/holdenanderson/allmydifferentsharpProjects/Survey-Response-Checker/bin/Debug/net10.0/Survey-Response-Checker.runtimeconfig.json
+/Users/holdenanderson/allmydifferentsharpProjects/Survey-Response-Checker/bin/Debug/net10.0/Survey-Response-Checker.dll
+/Users/holdenanderson/allmydifferentsharpProjects/Survey-Response-Checker/bin/Debug/net10.0/Survey-Response-Checker.pdb
+/Users/holdenanderson/allmydifferentsharpProjects/Survey-Response-Checker/obj/Debug/net10.0/Survey-Response-Checker.GeneratedMSBuildEditorConfig.editorconfig
+/Users/holdenanderson/allmydifferentsharpProjects/Survey-Response-Checker/obj/Debug/net10.0/Survey-Response-Checker.AssemblyInfoInputs.cache
+/Users/holdenanderson/allmydifferentsharpProjects/Survey-Response-Checker/obj/Debug/net10.0/Survey-Response-Checker.AssemblyInfo.cs
+/Users/holdenanderson/allmydifferentsharpProjects/Survey-Response-Checker/obj/Debug/net10.0/Survey-Response-Checker.csproj.CoreCompileInputs.cache
+/Users/holdenanderson/allmydifferentsharpProjects/Survey-Response-Checker/obj/Debug/net10.0/Survey-Response-Checker.dll
+/Users/holdenanderson/allmydifferentsharpProjects/Survey-Response-Checker/obj/Debug/net10.0/refint/Survey-Response-Checker.dll
+/Users/holdenanderson/allmydifferentsharpProjects/Survey-Response-Checker/obj/Debug/net10.0/Survey-Response-Checker.pdb
+/Users/holdenanderson/allmydifferentsharpProjects/Survey-Response-Checker/obj/Debug/net10.0/Survey-Response-Checker.genruntimeconfig.cache
+/Users/holdenanderson/allmydifferentsharpProjects/Survey-Response-Checker/obj/Debug/net10.0/ref/Survey-Response-Checker.dll
